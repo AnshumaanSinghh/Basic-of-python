@@ -9,8 +9,8 @@ while n>0:
     d=n%10
     rev=rev*10+d
     n=n//10
-    print("reverse",rev)
-    if rev == num:
-        print("pallindrome")
-    else:
-        print("not palindrome")    
+print("reverse",rev)
+if rev == num:
+    print("pallindrome")
+else:
+    print("not palindrome")    

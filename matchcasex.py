@@ -12,6 +12,9 @@ match operator:
     case "*":
         print("multiplication of number is:",num1 *num2)
     case "/":
-        print("divison of number is:",num1 /num2)
-    case "_":
+        if num2==0:
+            print("cannot divide by zero")
+        else:
+            print("divison of number is:",num1 /num2)
+    case _:
         print("enter a valid operator")    

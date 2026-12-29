@@ -12,7 +12,7 @@ Short Python programs I wrote while learning the language: input, conditions, lo
 | [`whileloop.py`](whileloop.py) | Counting with a `while` loop |
 | [`fibonacci.py`](fibonacci.py) | Prints the first n Fibonacci numbers |
 | [`palindrome.py`](palindrome.py) | Checks whether a number is a palindrome |
-| [`primeno.py`](primeno.py) | Factorial of n with `math.factorial` |
+| [`primeno.py`](primeno.py) | Factorial of n with `math.factorial` (the file name says prime, but it is a factorial program) |
 | [`patternprinting.py`](patternprinting.py) | Prints a square number pattern |
 | [`questions.py`](questions.py) | Prints a number pyramid |
 
@@ -23,6 +23,20 @@ You need Python 3.10 or newer, because `matchcasex.py` uses `match` / `case`.
 ```sh
 python fibonacci.py
 ```
+
+Most files ask for input when they start. `forloops.py` and `whileloop.py` do not.
+
+## Check
+
+```sh
+python test_programs.py
+```
+
+This runs every program with sample input and checks the output. GitHub Actions runs the same command on every push.
+
+## Related repo
+
+[Python-codes](https://github.com/AnshumaanSinghh/Python-codes) holds the same eleven programs from the same first commit. This repo is the main copy.
 
 ## License
 

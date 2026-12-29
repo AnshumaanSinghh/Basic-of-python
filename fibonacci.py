@@ -16,7 +16,7 @@ else:
     print(n2)
     for i in range(3,nterm+1):
         nth =n1+n2
-        print=(nth)
+        print(nth)
         n1=n2
         n2=nth
 
